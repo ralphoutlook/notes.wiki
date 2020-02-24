@@ -1,3 +1,4 @@
+# i.mx6 yocto 2.7 Notes
 ## references
 - [L4.19.35_1.1.0_LINUX_DOCS](https://www.nxp.com/webapp/Download?colCode=L4.19.35_1.1.0_LINUX_DOCS)
   - i.MX_Linux_Release_Notes.pdf
