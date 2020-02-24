@@ -11,3 +11,6 @@ $ git clone --branch v1.13.9.4 --depth=1 https://gerrit.googlesource.com/git-rep
 $ rm -rf bin/.git
 ```
 ***
+## manifest
+- [manifest notes](https://github.com/ralphoutlook/notes/wiki/manifest)
+***
