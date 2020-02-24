@@ -14,3 +14,13 @@ $ rm -rf bin/.git
 ## manifest
 - [manifest notes](https://github.com/ralphoutlook/notes/wiki/manifest)
 ***
+## fetch manifest and sync source code
+```
+$ repo init -u $url -b $branch -m $manifest
+```
+then you will get ${manifest}.xml, after having manifest file, use `repo sync` to synchronize
+the source code. 
+```
+$ repo sync
+```
+***
