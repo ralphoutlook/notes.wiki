@@ -29,24 +29,6 @@ $ source setup-environment build.imx6dlsabresd
 ### machine list and features
 for machine information, you have to check "`i.MX_Linux_Release_Notes.pdf`". 
 
-### bootloader
-build u-boot
-```
-$ bitbake u-boot-imx
-```
-build u-boot with more debug info
-```
-$ bitbake u-boot-imx -vDDD 
-```
-dump environment variables only
-```
-$ bitbake -e u-boot-imx
-```
-### kernel
-build kernel
-```
-$ bitbake linux-imx
-```
 ### devtool
 modify code
 ```
