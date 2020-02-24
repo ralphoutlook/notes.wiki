@@ -1,4 +1,5 @@
 # Linux FAQ Notes
+## [log your command output](https://github.com/ralphoutlook/notes/wiki/log-your-command-output)
 ## find out what program using sound
 ```
 $ fuser -v /dev/snd/*
