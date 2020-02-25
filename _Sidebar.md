@@ -1,5 +1,6 @@
 - [Linux](https://github.com/ralphoutlook/notes/wiki/linux)
   - [FAQ](https://github.com/ralphoutlook/notes/wiki/linux-faq)
+  - [commands](https://github.com/ralphoutlook/notes/wiki/linux-commands)
 - [i.mx6 Yocto 2.7](https://github.com/ralphoutlook/notes/wiki/i.mx6-yocto-2.7)
   - [fetch source](https://github.com/ralphoutlook/notes/wiki/i.mx6-yocto-2.7-fetch-souce)
   - [environment](https://github.com/ralphoutlook/notes/wiki/i.mx6-yocto-2.7-env)
