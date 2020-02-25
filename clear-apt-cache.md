@@ -26,7 +26,7 @@ Perform a simulation of the whole process.
 ```
 $ sudo apt-get clean --dry-run
 ```
-``
+```
 Del /var/cache/apt/archives/* /var/cache/apt/archives/partial/*
 Del /var/lib/apt/lists/partial/*
 Del /var/cache/apt/pkgcache.bin /var/cache/apt/srcpkgcache.bin
