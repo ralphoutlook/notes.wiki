@@ -1,4 +1,6 @@
 # Linux FAQ
+## [How to clear the APT cache](https://github.com/ralphoutlook/notes/wiki/linux-faq-clear-apt-cache)
+
 ## [log your command output](https://github.com/ralphoutlook/notes/wiki/log-your-command-output)
 ## find out what program using sound
 ```
