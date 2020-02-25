@@ -1,4 +1,5 @@
 - [Linux](https://github.com/ralphoutlook/notes/wiki/linux)
+  - [bash](https://github.com/ralphoutlook/notes/wiki/bash)
   - [FAQ](https://github.com/ralphoutlook/notes/wiki/linux-faq)
   - [commands](https://github.com/ralphoutlook/notes/wiki/linux-commands)
 - [i.mx6 Yocto 2.7](https://github.com/ralphoutlook/notes/wiki/i.mx6-yocto-2.7)
