@@ -165,3 +165,11 @@ compare kernel config between ubc-220 and wise-710
 
 
 ```
+
+try to modify the Yocto project linux-imx config
+
+```
+$ bitbake linux-imx -c menuconfig
+```
+
+
